@@ -9,8 +9,8 @@ on:
   #   - cron: '0 */2 * * *'
   workflow_dispatch:
     inputs:
-      max_nodes:
-        description: '最多检测多少个节点（默认 150 保护 CF 免费额度，0 = 全部）'
+      max_nodes:.github/workflows/check.yml.github/workflows/check.yml
+        description: '最多检测多少个节点（默认 150 保护 CF 免费额度，0 = 全部）'.github/workflows/check.yml
         required: false
         default: '150'
       concurrency:
